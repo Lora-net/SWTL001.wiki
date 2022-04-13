@@ -10,7 +10,7 @@ All the binaries below can be downloaded in one archive [here](files/lr11xx-upda
 
 | Version           | File                                                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| lr1120_trx_0x0101 | [lr11xx-updater-tool_v2.0.0_lr1120_trx_0x0307.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1120_trx_0x0101.bin) |
+| lr1120_trx_0x0101 | [lr11xx-updater-tool_v2.0.0_lr1120_trx_0x0101.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1120_trx_0x0101.bin) |
 
 ### Update for LR1110 transceiver
 
