@@ -1,1 +1,30 @@
-# Welcome to the SWTL001 wiki!
+# Welcome to the SWTL001 wiki
+
+## Binaries
+
+This section gathers all the pre-compiled binaries to update LR11xx chips used in a (Nucleo-L476RG / LR11xx shield) setup.
+
+All the binaries below can be downloaded in one archive [here](files/lr11xx-updater-tool/lr11xx-updater-tool_pre-compiled-binaries.zip).
+
+### Update for LR1120 transceiver
+
+| Version           | File                                                                                                                           |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| lr1120_trx_0x0101 | [lr11xx-updater-tool_v2.0.0_lr1120_trx_0x0307.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1120_trx_0x0101.bin) |
+
+### Update for LR1110 transceiver
+
+| Version           | File                                                                                                                           |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| lr1110_trx_0x0307 | [lr11xx-updater-tool_v2.0.0_lr1110_trx_0x0307.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_trx_0x0307.bin) |
+| lr1110_trx_0x0306 | [lr11xx-updater-tool_v2.0.0_lr1110_trx_0x0306.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_trx_0x0306.bin) |
+| lr1110_trx_0x0305 | [lr11xx-updater-tool_v2.0.0_lr1110_trx_0x0305.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_trx_0x0305.bin) |
+| lr1110_trx_0x0304 | [lr11xx-updater-tool_v2.0.0_lr1110_trx_0x0304.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_trx_0x0304.bin) |
+| lr1110_trx_0x0303 | [lr11xx-updater-tool_v2.0.0_lr1110_trx_0x0303.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_trx_0x0303.bin) |
+
+### Update for LoRa Basics Modem-E (based on LR1110 transceiver)
+
+| Version             | File                                                                                                                        |
+| ------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| lr1110_modem_v1.1.7 | [lr11xx-updater-tool_v2.0.0_modem_v1.1.7.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_modem_v1.1.7.bin) |
+| lr1110_modem_v1.0.7 | [lr11xx-updater-tool_v2.0.0_modem_v1.0.7.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_modem_v1.0.7.bin) |
