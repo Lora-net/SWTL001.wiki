@@ -26,5 +26,6 @@ All the binaries below can be downloaded in one archive [here](files/lr11xx-upda
 
 | Version             | File                                                                                                                        |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| lr1110_modem_v1.1.8 | [lr11xx-updater-tool_v2.0.0_modem_v1.1.8.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_modem_v1.1.8.bin) |
 | lr1110_modem_v1.1.7 | [lr11xx-updater-tool_v2.0.0_modem_v1.1.7.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_modem_v1.1.7.bin) |
 | lr1110_modem_v1.0.7 | [lr11xx-updater-tool_v2.0.0_modem_v1.0.7.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_modem_v1.0.7.bin) |
