@@ -6,6 +6,12 @@ This section gathers all the pre-compiled binaries to update LR11xx chips used i
 
 All the binaries below can be downloaded in one archive [here](files/lr11xx-updater-tool/lr11xx-updater-tool_pre-compiled-binaries.zip).
 
+### Update for LR1121 transceiver
+
+| Version           | File                                                                                                                           |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| lr1121_trx_0x0101 | [lr11xx-updater-tool_v2.1.0_lr1121_trx_0x0101.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.1.0_lr1121_trx_0x0101.bin) |
+
 ### Update for LR1120 transceiver
 
 | Version           | File                                                                                                                           |
