@@ -10,6 +10,7 @@ All the binaries below can be downloaded in one archive [here](files/lr11xx-upda
 
 | Version           | File                                                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| lr1121_trx_0x0103 | [lr11xx-updater-tool_v2.3.0_lr1121_trx_0x0103.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.3.0_lr1121_trx_0x0103.bin) |
 | lr1121_trx_0x0102 | [lr11xx-updater-tool_v2.2.0_lr1121_trx_0x0102.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.2.0_lr1121_trx_0x0102.bin) |
 | lr1121_trx_0x0101 | [lr11xx-updater-tool_v2.1.0_lr1121_trx_0x0101.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.1.0_lr1121_trx_0x0101.bin) |
 
@@ -17,6 +18,7 @@ All the binaries below can be downloaded in one archive [here](files/lr11xx-upda
 
 | Version           | File                                                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| lr1120_trx_0x0201 | [lr11xx-updater-tool_v2.3.0_lr1120_trx_0x0201.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.3.0_lr1120_trx_0x0201.bin) |
 | lr1120_trx_0x0102 | [lr11xx-updater-tool_v2.2.0_lr1120_trx_0x0102.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.2.0_lr1120_trx_0x0102.bin) |
 | lr1120_trx_0x0101 | [lr11xx-updater-tool_v2.0.0_lr1120_trx_0x0101.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1120_trx_0x0101.bin) |
 
@@ -24,6 +26,7 @@ All the binaries below can be downloaded in one archive [here](files/lr11xx-upda
 
 | Version           | File                                                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| lr1110_trx_0x0401 | [lr11xx-updater-tool_v2.3.0_lr1110_trx_0x0401.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.3.0_lr1110_trx_0x0401.bin) |
 | lr1110_trx_0x0308 | [lr11xx-updater-tool_v2.2.0_lr1110_trx_0x0308.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.2.0_lr1110_trx_0x0308.bin) |
 | lr1110_trx_0x0307 | [lr11xx-updater-tool_v2.0.0_lr1110_trx_0x0307.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_trx_0x0307.bin) |
 | lr1110_trx_0x0306 | [lr11xx-updater-tool_v2.0.0_lr1110_trx_0x0306.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_trx_0x0306.bin) |
