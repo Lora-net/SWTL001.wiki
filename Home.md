@@ -36,15 +36,16 @@ All the binaries below can be downloaded in one archive [here](files/lr11xx-upda
 
 ### Update for LoRa Basics Modem-E (based on LR1110 transceiver)
 
-| Version             | File                                                                                                                        |
-| ------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| lr1110_modem_v1.1.9 | [lr11xx-updater-tool_v2.5.1_modem_v1.1.9.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.5.1_lr1110_modem_v1.1.9.bin) |
-| lr1110_modem_v1.1.8 | [lr11xx-updater-tool_v2.0.0_modem_v1.1.8.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_modem_v1.1.8.bin) |
-| lr1110_modem_v1.1.7 | [lr11xx-updater-tool_v2.0.0_modem_v1.1.7.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_modem_v1.1.7.bin) |
-| lr1110_modem_v1.0.7 | [lr11xx-updater-tool_v2.0.0_modem_v1.0.7.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_modem_v1.0.7.bin) |
+| Version           | File                                                                                                                           |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| lr1110_modem_v1.1.9 | [lr11xx-updater-tool_v2.5.1_lr1110_modem_v1.1.9.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.5.1_lr1110_modem_v1.1.9.bin) |
+| lr1110_modem_v1.1.8 | [lr11xx-updater-tool_v2.0.0_lr1110_modem_v1.1.8.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_modem_v1.1.8.bin) |
+| lr1110_modem_v1.1.7 | [lr11xx-updater-tool_v2.0.0_lr1110_modem_v1.1.7.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_modem_v1.1.7.bin) |
+| lr1110_modem_v1.0.7 | [lr11xx-updater-tool_v2.0.0_lr1110_modem_v1.0.7.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.0.0_lr1110_modem_v1.0.7.bin) |
 
 ### Update for LoRa Basics Modem-E v2 (based on LR1121 transceiver)
 
-| Version             | File                                                                                                                        |
-| ------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| lr1121_modem_v2.0.1 | [lr11xx-updater-tool_v2.5.1_modem_v2.0.1.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.5.1_lr1121_modem_v2.0.1.bin) |
+| Version           | File                                                                                                                           |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| lr1121_modem_v2.0.2 | [lr11xx-updater-tool_v2.5.2_lr1121_modem_v2.0.2.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.5.2_lr1121_modem_v2.0.2.bin) |
+| lr1121_modem_v2.0.1 | [lr11xx-updater-tool_v2.5.1_lr1121_modem_v2.0.1.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.5.1_lr1121_modem_v2.0.1.bin) |
