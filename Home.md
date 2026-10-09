@@ -10,6 +10,10 @@ All the binaries below can be downloaded in one archive [here](files/lr11xx-upda
 
 | Version           | File                                                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| lr1121_trx_A30101_bl_2100 | [lr11xx-updater-tool_v2.7.0_lr1121_transceiver_A30101_bl_2100.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1121_transceiver_A30101_bl_2100.bin) |
+| lr1121_trx_A30101 | [lr11xx-updater-tool_v2.7.0_lr1121_transceiver_A30101.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1121_transceiver_A30101.bin) |
+| lr1121_trx_0105_bl_2100 | [lr11xx-updater-tool_v2.7.0_lr1121_transceiver_0105_bl_2100.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1121_transceiver_0105_bl_2100.bin) |
+| lr1121_trx_0105 | [lr11xx-updater-tool_v2.7.0_lr1121_transceiver_0105.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1121_transceiver_0105.bin) |
 | lr1121_trx_0104_bl_2100 | [lr11xx-updater-tool_v2.6.0_lr1121_transceiver_0104_bl_2100.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.6.0_lr1121_transceiver_0104_bl_2100.bin) |
 | lr1121_trx_0104 | [lr11xx-updater-tool_v2.6.0_lr1121_transceiver_0104.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.6.0_lr1121_transceiver_0104.bin) |
 | lr1121_trx_0x0103 | [lr11xx-updater-tool_v2.3.0_lr1121_trx_0x0103.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.3.0_lr1121_trx_0x0103.bin) |
@@ -20,6 +24,10 @@ All the binaries below can be downloaded in one archive [here](files/lr11xx-upda
 
 | Version           | File                                                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| lr1120_trx_A20101_bl_2000 | [lr11xx-updater-tool_v2.7.0_lr1120_transceiver_A20101_bl_2000.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1120_transceiver_A20101_bl_2000.bin) |
+| lr1120_trx_A20101 | [lr11xx-updater-tool_v2.7.0_lr1120_transceiver_A20101.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1120_transceiver_A20101.bin) |
+| lr1120_trx_0203_bl_2000 | [lr11xx-updater-tool_v2.7.0_lr1120_transceiver_0203_bl_2000.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1120_transceiver_0203_bl_2000.bin) |
+| lr1120_trx_0203 | [lr11xx-updater-tool_v2.7.0_lr1120_transceiver_0203.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1120_transceiver_0203.bin) |
 | lr1120_trx_0202_bl_2000 | [lr11xx-updater-tool_v2.6.0_lr1120_transceiver_0202_bl_2000.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.6.0_lr1120_transceiver_0202_bl_2000.bin) |
 | lr1120_trx_0202 | [lr11xx-updater-tool_v2.6.0_lr1120_transceiver_0202.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.6.0_lr1120_transceiver_0202.bin) |
 | lr1120_trx_0x0201 | [lr11xx-updater-tool_v2.3.0_lr1120_trx_0x0201.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.3.0_lr1120_trx_0x0201.bin) |
@@ -30,6 +38,10 @@ All the binaries below can be downloaded in one archive [here](files/lr11xx-upda
 
 | Version           | File                                                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| lr1110_trx_A10303_bl_6500 | [lr11xx-updater-tool_v2.7.0_lr1110_transceiver_A10303_bl_6500.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1110_transceiver_A10303_bl_6500.bin) |
+| lr1110_trx_A10303 | [lr11xx-updater-tool_v2.7.0_lr1110_transceiver_A10303.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1110_transceiver_A10303.bin) |
+| lr1110_trx_0403_bl_6500 | [lr11xx-updater-tool_v2.7.0_lr1110_transceiver_0403_bl_6500.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1110_transceiver_0403_bl_6500.bin) |
+| lr1110_trx_0403 | [lr11xx-updater-tool_v2.7.0_lr1110_transceiver_0403.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1110_transceiver_0403.bin) |
 | lr1110_trx_0402_bl_6500 | [lr11xx-updater-tool_v2.6.0_lr1110_transceiver_0402_bl_6500.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.6.0_lr1110_transceiver_0402_bl_6500.bin) |
 | lr1110_trx_0402 | [lr11xx-updater-tool_v2.6.0_lr1110_transceiver_0402.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.6.0_lr1110_transceiver_0402.bin) |
 | lr1110_trx_0x0401 | [lr11xx-updater-tool_v2.3.0_lr1110_trx_0x0401.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.3.0_lr1110_trx_0x0401.bin) |
@@ -44,6 +56,8 @@ All the binaries below can be downloaded in one archive [here](files/lr11xx-upda
 
 | Version           | File                                                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| lr1110_modem_v2.1.1_bl_6500 | [lr11xx-updater-tool_v2.7.0_lr1110_modem_v2.1.1_bl_6500.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1110_modem_v2.1.1_bl_6500.bin) |
+| lr1110_modem_v2.1.1 | [lr11xx-updater-tool_v2.7.0_lr1110_modem_v2.1.1.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1110_modem_v2.1.1.bin) |
 | lr1110_modem_v2.1.0_bl_6500 | [lr11xx-updater-tool_v2.6.0_lr1110_modem_v2.1.0_bl_6500.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.6.0_lr1110_modem_v2.1.0_bl_6500.bin) |
 | lr1110_modem_v2.1.0 | [lr11xx-updater-tool_v2.6.0_lr1110_modem_v2.1.0.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.6.0_lr1110_modem_v2.1.0.bin) |
 | lr1110_modem_v1.1.9 | [lr11xx-updater-tool_v2.5.1_lr1110_modem_v1.1.9.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.5.1_lr1110_modem_v1.1.9.bin) |
@@ -55,6 +69,8 @@ All the binaries below can be downloaded in one archive [here](files/lr11xx-upda
 
 | Version           | File                                                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| lr1121_modem_v2.1.1_bl_2100 | [lr11xx-updater-tool_v2.7.0_lr1121_modem_v2.1.1_bl_2100.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1121_modem_v2.1.1_bl_2100.bin) |
+| lr1121_modem_v2.1.1 | [lr11xx-updater-tool_v2.7.0_lr1121_modem_v2.1.1.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.7.0_lr1121_modem_v2.1.1.bin) |
 | lr1121_modem_v2.1.0_bl_2100 | [lr11xx-updater-tool_v2.6.0_lr1121_modem_v2.1.0_bl_2100.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.6.0_lr1121_modem_v2.1.0_bl_2100.bin) |
 | lr1121_modem_v2.1.0 | [lr11xx-updater-tool_v2.6.0_lr1121_modem_v2.1.0.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.6.0_lr1121_modem_v2.1.0.bin) |
 | lr1121_modem_v2.0.2 | [lr11xx-updater-tool_v2.5.2_lr1121_modem_v2.0.2.bin](files/lr11xx-updater-tool/lr11xx-updater-tool_v2.5.2_lr1121_modem_v2.0.2.bin) |
